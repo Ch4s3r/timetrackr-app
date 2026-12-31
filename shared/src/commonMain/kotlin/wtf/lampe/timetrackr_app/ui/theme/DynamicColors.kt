@@ -1,0 +1,7 @@
+package wtf.lampe.timetrackr_app.ui.theme
+
+import androidx.compose.material3.ColorScheme
+import androidx.compose.runtime.Composable
+
+@Composable
+expect fun dynamicColorScheme(darkTheme: Boolean): ColorScheme?

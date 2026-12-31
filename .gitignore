@@ -1,0 +1,33 @@
+*.iml
+.kotlin
+.gradle
+**/build/
+xcuserdata
+!src/**/build/
+local.properties
+.idea
+.DS_Store
+captures
+.externalNativeBuild
+.cxx
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+**/xcshareddata/WorkspaceSettings.xcsettings
+node_modules/
+.devenv*
+devenv.local.nix
+devenv.local.yaml
+
+# Local tool state
+.android/
+.direnv/
+.serena/
+.superpowers/
+.claude/settings.local.json
+
+# Node artifacts from tooling
+package.json
+package-lock.json

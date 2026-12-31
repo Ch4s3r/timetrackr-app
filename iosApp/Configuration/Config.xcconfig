@@ -1,0 +1,7 @@
+TEAM_ID=
+
+PRODUCT_NAME=timetrackr-app
+PRODUCT_BUNDLE_IDENTIFIER=wtf.lampe.timetrackr_app.timetrackr-app$(TEAM_ID)
+
+CURRENT_PROJECT_VERSION=1
+MARKETING_VERSION=1.0
